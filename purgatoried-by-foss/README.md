@@ -1,4 +1,4 @@
-# Killed by Penguins
+# Purgatoried by Foss
 
 A minimalist memorial site for Linux distributions, FOSS apps, services, and
 hardware that have been discontinued, abandoned, or otherwise unceremoniously
